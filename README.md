@@ -129,4 +129,3 @@ QA Engineer | Manual & Automation Testing
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository!
